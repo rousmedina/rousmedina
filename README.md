@@ -1,33 +1,36 @@
-# ¡Hola, soy Rosmery Medina! 👋
+<img src="assets/cabecera.png" alt="Rous Medina. Diseño y programo webs. Barcelona." width="100%">
 
-### 🎨 Diseñadora Gráfica, UX/UI & 💻 Estudiante de Desarrollo de Aplicaciones Web (DAW)
+## Hola, soy Rous 👋
 
----
+Diseñadora gráfica y UX/UI con más de 7 años de experiencia, ahora también programando. Estudio el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)** en Planeta FP.
 
-### 🚀 Sobre mí / Bio
-* 🎓 Actualmente estoy cursando el **CFGS en Desarrollo de Aplicaciones Web (DAW)** en Planeta FP.
-* 💼 Cuento con más de 7 años de experiencia profesional como **Diseñadora Gráfica**, desarrollando piezas visuales, maquetación editorial y contenidos digitales para entornos educativos e institucionales (como el Ministerio de Educación) y agencias de marketing.
-* 💡 Mi objetivo profesional es fusionar mi sólida base en **UX/UI y diseño digital** con la programación web, creando aplicaciones funcionales, accesibles, eficientes y con una excelente experiencia de usuario.
+He diseñado para el Ministerio de Educación del Perú y para agencias de marketing. Me interesa la parte donde se juntan las dos cosas: interfaces claras, accesibles y que funcionan.
 
----
+## Proyecto destacado
 
-### 🛠️ Tech Stack / Tecnologías
+<a href="https://rousmedina.github.io/proyectos-raspberry/"><img src="assets/construyelo.jpg" alt="Constrúyelo tú: 12 proyectos para casa con Raspberry Pi y ESP32" width="100%"></a>
 
-* **Desarrollo Web & Programación:** `HTML5`, `CSS3`, `JavaScript`, `Java`, `SQL`
-* **Control de Versiones & Entornos:** `Git`, `GitHub`, `Visual Studio Code`
-* **Diseño & Prototipado:** `Figma`, `Adobe Creative Cloud`, `UX/UI Design`
+**Constrúyelo tú** · Guía web en español con 12 proyectos de Raspberry Pi y ESP32, con precios, filtros y seguimiento del avance. Hecha con HTML, CSS y JavaScript, con ayuda de IA.
 
----
+[Ver la web](https://rousmedina.github.io/proyectos-raspberry/) · [Ver el código](https://github.com/rousmedina/proyectos-raspberry)
 
-### 📚 Líneas de aprendizaje actual
-* ⚛️ Profundizando en frameworks Frontend y librerías modernas de JavaScript.
-* 🗄️ Gestión y diseño de bases de datos relacionales.
-* ♿ Aplicación de estándares de accesibilidad (WCAG) y diseño responsive avanzado.
+## Más proyectos
 
----
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| [API Curious Facts](https://github.com/laugarci/API-CuriousFacts) | Datos curiosos desde una API, con favoritos. En pareja con Laura García. | JavaScript, CSS, Jest |
+| [SoundWave](https://github.com/Sound-IA/SoundIA) | Landing de una plataforma de música. En equipo. | React, CSS |
+| [To-do Nómada](https://github.com/rousmedina/To-do-nomadApp) | Lista de tareas con registro y acceso. | HTML, CSS, JavaScript |
+| [Piedra, papel o tijera](https://github.com/rousmedina/Proyecto_final) | Juego de consola con marcador. | C++ |
 
-### 📫 Enlaces de contacto
-* 💼 **LinkedIn:** https://www.linkedin.com/in/rouslinares/
-* 🎨 **Portafolio / Behance:** https://www.behance.net/rousmery
-* ✉️ **Correo Profesional:** Rousmedina21@gmail.com
--->
+## Con qué trabajo
+
+**Desarrollo:** HTML, CSS, JavaScript, Java, SQL, Git
+
+**Diseño:** Figma, Adobe Creative Cloud, UX/UI, maquetación editorial
+
+**Aprendiendo ahora:** frameworks de frontend, bases de datos relacionales y accesibilidad (WCAG)
+
+## Hablamos
+
+[LinkedIn](https://www.linkedin.com/in/rouslinares/) · [Behance](https://www.behance.net/rousmery) · [Rousmedina21@gmail.com](mailto:Rousmedina21@gmail.com)
