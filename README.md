@@ -2,7 +2,7 @@
 
 ## Hola, soy Rous 👋
 
-Diseñadora gráfica y UX/UI con más de 7 años de experiencia, ahora también programando. Estudio el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)** en Planeta FP.
+Diseñadora gráfica y UX/UI con más de 10 años de experiencia, ahora también programando. Estudio el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)** en Planeta FP.
 
 He diseñado para el Ministerio de Educación del Perú y para agencias de marketing. Me interesa la parte donde se juntan las dos cosas: interfaces claras, accesibles y que funcionan.
 
